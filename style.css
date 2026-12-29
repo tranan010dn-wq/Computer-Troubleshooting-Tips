@@ -1,2 +1,197 @@
 
-.article-wrap{max-width:850px;margin:0 auto;padding:65px 7% 90px}.back{display:inline-block;color:var(--cyan);margin-bottom:35px}.article-wrap h1{font:700 clamp(2.3rem,5vw,3.8rem)/1.12 'Space Grotesk';margin:15px 0}.lead{font-size:1.12rem;color:#b6c4d7;margin:0 0 35px}.article-body{background:#111d30;border:1px solid var(--line);border-radius:16px;padding:28px 34px;color:#d5deea}.article-body li{padding:8px 0}.article-body li::marker{color:var(--cyan)}.safety{margin-top:28px;padding:18px;background:#17333b;border-left:3px solid var(--cyan);border-radius:7px}.source-note{color:#91a1b8;font-size:.85rem;margin-top:25px}@media(max-width:540px){.article-body{padding:20px}.article-wrap{padding-top:45px}}
+/* ==============================
+   COMPUTER TIPS - GLOBAL STYLE
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background: #07111f;
+    color: #eaf2ff;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.topbar {
+    background: #0b1728;
+    border-bottom: 1px solid #203951;
+    min-height: 72px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #38bdf8;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.brand-mark {
+    background: #075985;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-weight: 800;
+}
+
+.brand small {
+    display: block;
+    color: #91a1b8;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 24px;
+}
+
+.topbar nav a {
+    color: #bdcce0;
+    font-size: 14px;
+}
+
+.topbar nav a:hover,
+footer a:hover {
+    color: #38bdf8;
+}
+
+/* ARTICLE */
+
+.article-wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 65px 25px 90px;
+}
+
+.back {
+    display: inline-block;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    display: block;
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.article-wrap h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.25;
+    margin: 15px 0;
+    color: #eaf2ff;
+}
+
+.lead {
+    font-size: 16px;
+    color: #a8bad0;
+    margin: 0 0 35px;
+}
+
+.article-body {
+    background: #111d30;
+    border: 1px solid #203951;
+    border-radius: 16px;
+    padding: 35px 40px;
+    color: #d5deea;
+}
+
+.article-body ol {
+    padding-left: 25px;
+}
+
+.article-body li {
+    padding: 8px 0;
+}
+
+.article-body li::marker {
+    color: #38bdf8;
+}
+
+.article-body p {
+    margin-top: 20px;
+}
+
+.safety {
+    margin-top: 28px;
+    padding: 18px;
+    background: #17333b;
+    border-left: 3px solid #38bdf8;
+    border-radius: 7px;
+}
+
+.source-note {
+    color: #91a1b8;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b1728;
+    border-top: 1px solid #203951;
+    padding: 30px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: #91a1b8;
+    font-size: 12px;
+}
+
+footer .brand {
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .topbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .topbar nav {
+        gap: 18px;
+    }
+
+    .article-wrap {
+        padding: 40px 18px 60px;
+    }
+
+    .article-body {
+        padding: 22px 18px;
+    }
+
+    .article-wrap h1 {
+        font-size: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
