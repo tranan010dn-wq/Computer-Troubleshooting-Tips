@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tranan010dn-wq.github.io/Computer-Troubleshooting-Tips/sitemap.xml
