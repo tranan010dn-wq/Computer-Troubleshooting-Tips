@@ -1,1 +1,213 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Máy tính Windows chạy chậm: 6 bước kiểm tra an toàn"><title>Máy tính Windows chạy chậm: 6 bước kiểm tra an toàn | Computer Troubleshooting Tips</title><link rel="stylesheet" href="../style.css"></head><body><header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">CT</span><span>Computer <b>Troubleshooting Tips</b><small>Hiểu lỗi · Sửa đúng · Dùng an toàn</small></span></a><nav><a href="../index.html#guides">Hướng dẫn</a><a href="../index.html#about">Giới thiệu</a></nav></header><main class="article-wrap"><a class="back" href="../index.html#guides">← Tất cả hướng dẫn</a><span class="eyebrow">WINDOWS · HƯỚNG DẪN</span><h1>Máy tính Windows chạy chậm: 6 bước kiểm tra an toàn</h1><p class="lead">Nếu máy tính chậm bất thường, hãy kiểm tra theo thứ tự từ dễ đến khó. Trước khi thay đổi cài đặt, lưu công việc đang làm và sao lưu tệp quan trọng.</p><div class="article-body"><ol><li><b>Khởi động lại máy.</b> Việc này có thể giải phóng tiến trình bị treo tạm thời.</li><li><b>Kiểm tra ứng dụng khởi động.</b> Mở Task Manager → Startup apps và chỉ tắt ứng dụng bạn nhận ra, không tắt thành phần bảo mật hoặc trình điều khiển.</li><li><b>Kiểm tra dung lượng.</b> Vào Settings → System → Storage để xem mục nào đang chiếm chỗ.</li><li><b>Cập nhật Windows.</b> Vào Settings → Windows Update và cài bản cập nhật phù hợp.</li><li><b>Đóng ứng dụng không dùng.</b> Quan sát Task Manager để nhận biết ứng dụng đang dùng nhiều CPU hoặc bộ nhớ.</li><li><b>Quét bảo mật.</b> Dùng Windows Security hoặc phần mềm bảo mật tin cậy đã cài.</li></ol><div class="safety"><b>Lưu ý an toàn:</b> Nếu thiết bị có dấu hiệu hư hỏng vật lý, quá nóng bất thường, có dữ liệu quan trọng hoặc bạn không chắc một thao tác sẽ làm gì, hãy dừng lại và nhờ kỹ thuật viên đáng tin cậy hỗ trợ.</div><p class="source-note">Bài viết cung cấp thông tin phổ thông, có thể cần điều chỉnh theo phiên bản hệ điều hành và thiết bị.</p></div></main><footer><a class="brand small" href="../index.html"><span class="brand-mark">CT</span><span>Computer <b>Troubleshooting Tips</b></span></a><span>© 2026 · Nội dung hướng dẫn tham khảo</span></footer></body></html>
+
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="description" content="Hướng dẫn tìm nguyên nhân và khắc phục máy tính Windows chạy chậm qua 6 bước đơn giản, an toàn và dễ thực hiện.">
+
+<meta name="robots" content="index,follow">
+<title>Máy tính Windows chạy chậm: 6 cách khắc phục | Computer Tips</title>
+
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="../index.html">
+<span class="brand-mark">CT</span>
+<span>Computer <b>Troubleshooting Tips</b>
+<small>Hiểu lỗi · Sửa đúng · Dùng an toàn</small>
+</span>
+</a>
+
+<nav>
+<a href="../index.html#guides">Hướng dẫn</a>
+<a href="../gioi-thieu.html">Giới thiệu</a>
+</nav>
+</header>
+
+<main class="article-wrap">
+
+<a class="back" href="../index.html#guides">← Tất cả hướng dẫn</a>
+
+<span class="eyebrow">WINDOWS · HƯỚNG DẪN</span>
+
+<h1>Máy tính Windows chạy chậm: 6 cách khắc phục hiệu quả</h1>
+
+<p class="lead">
+Máy tính Windows chạy chậm, mở ứng dụng lâu hoặc thường xuyên bị đứng có thể do nhiều nguyên nhân. Bài viết này hướng dẫn bạn kiểm tra và xử lý từng bước một cách an toàn.
+</p>
+
+<div class="article-body">
+
+<h2 id="nguyen-nhan">1. Vì sao máy tính Windows chạy chậm?</h2>
+
+<p>Một số nguyên nhân phổ biến gồm:</p>
+
+<ul>
+<li>Có quá nhiều ứng dụng chạy cùng lúc.</li>
+<li>Nhiều chương trình tự khởi động cùng Windows.</li>
+<li>Ổ đĩa gần đầy dung lượng.</li>
+<li>Windows hoặc trình điều khiển chưa được cập nhật.</li>
+<li>Máy tính đang chạy ứng dụng tiêu tốn nhiều tài nguyên.</li>
+<li>Phần mềm không mong muốn ảnh hưởng đến hoạt động của máy.</li>
+</ul>
+
+<h2 id="kiem-tra">2. Sáu bước khắc phục máy tính chạy chậm</h2>
+
+<h3>Bước 1: Khởi động lại máy tính</h3>
+
+<p>
+Khởi động lại giúp đóng các tiến trình tạm thời và giải quyết một số lỗi phần mềm.
+</p>
+
+<ul>
+<li>Lưu tất cả tài liệu đang làm việc.</li>
+<li>Mở Start.</li>
+<li>Chọn Power → Restart.</li>
+<li>Chờ Windows khởi động lại hoàn tất.</li>
+</ul>
+
+<h3>Bước 2: Kiểm tra ứng dụng khởi động cùng Windows</h3>
+
+<p>
+Một số ứng dụng tự chạy khi bật máy có thể làm thời gian khởi động lâu hơn.
+</p>
+
+<ol>
+<li>Nhấn Ctrl + Shift + Esc để mở Task Manager.</li>
+<li>Chọn Startup apps.</li>
+<li>Xem danh sách các ứng dụng.</li>
+<li>Chỉ tắt ứng dụng bạn nhận biết và không cần tự khởi động.</li>
+</ol>
+
+<p>Không tắt các thành phần bảo mật, trình điều khiển hoặc ứng dụng hệ thống khi chưa hiểu rõ chức năng.</p>
+
+<h3>Bước 3: Kiểm tra dung lượng ổ đĩa</h3>
+
+<p>
+Ổ đĩa gần đầy có thể ảnh hưởng đến khả năng hoạt động của Windows.
+</p>
+
+<ol>
+<li>Mở Settings.</li>
+<li>Chọn System.</li>
+<li>Chọn Storage.</li>
+<li>Kiểm tra dung lượng còn trống.</li>
+<li>Xem các mục đang chiếm nhiều dung lượng.</li>
+</ol>
+
+<p>
+Chỉ xóa những tệp bạn biết rõ là không còn cần thiết. Nên kiểm tra kỹ trước khi xóa dữ liệu cá nhân.
+</p>
+
+<h3>Bước 4: Cập nhật Windows</h3>
+
+<p>
+Các bản cập nhật phù hợp có thể sửa lỗi và cải thiện tính ổn định của hệ thống.
+</p>
+
+<ol>
+<li>Mở Settings.</li>
+<li>Chọn Windows Update.</li>
+<li>Kiểm tra bản cập nhật.</li>
+<li>Thực hiện cập nhật nếu phù hợp.</li>
+<li>Khởi động lại khi Windows yêu cầu.</li>
+</ol>
+
+<h3>Bước 5: Kiểm tra ứng dụng đang sử dụng tài nguyên</h3>
+
+<p>
+Task Manager giúp nhận biết ứng dụng nào đang sử dụng nhiều CPU, Memory hoặc Disk.
+</p>
+
+<ol>
+<li>Mở Task Manager.</li>
+<li>Chọn Processes.</li>
+<li>Quan sát các cột CPU, Memory và Disk.</li>
+<li>Kiểm tra ứng dụng đang sử dụng tài nguyên cao.</li>
+</ol>
+
+<p>
+Nếu nhận ra ứng dụng không cần thiết, hãy đóng ứng dụng đó bình thường. Không kết thúc tiến trình hệ thống khi chưa biết rõ chức năng.
+</p>
+
+<h3>Bước 6: Kiểm tra bảo mật</h3>
+
+<p>
+Phần mềm không mong muốn đôi khi có thể làm máy tính hoạt động bất thường.
+</p>
+
+<ol>
+<li>Mở Windows Security.</li>
+<li>Chọn Virus & threat protection.</li>
+<li>Kiểm tra trạng thái bảo vệ.</li>
+<li>Chạy quét bảo mật bằng công cụ đáng tin cậy.</li>
+</ol>
+
+<h2 id="phong-ngua">3. Cách hạn chế máy tính chạy chậm trở lại</h2>
+
+<ul>
+<li>Chỉ cài đặt ứng dụng từ nguồn đáng tin cậy.</li>
+<li>Không mở các tệp đính kèm đáng ngờ.</li>
+<li>Duy trì dung lượng lưu trữ phù hợp.</li>
+<li>Cập nhật Windows và ứng dụng thường xuyên.</li>
+<li>Không chạy quá nhiều ứng dụng cùng lúc.</li>
+<li>Sao lưu dữ liệu quan trọng định kỳ.</li>
+</ul>
+
+<h2 id="faq">4. Câu hỏi thường gặp</h2>
+
+<h3>Máy tính chạy chậm có nhất thiết phải cài lại Windows không?</h3>
+
+<p>
+Không. Nên kiểm tra nguyên nhân trước. Nhiều trường hợp có thể xử lý bằng cách kiểm tra ứng dụng, dung lượng lưu trữ hoặc cập nhật hệ thống.
+</p>
+
+<h3>Tại sao máy tính khởi động rất lâu?</h3>
+
+<p>
+Có thể do nhiều ứng dụng khởi động cùng Windows, ổ đĩa hoạt động chậm hoặc hệ thống đang cài đặt cập nhật.
+</p>
+
+<h3>Có nên sử dụng phần mềm tăng tốc máy tính không?</h3>
+
+<p>
+Không nên cài các phần mềm không rõ nguồn gốc quảng cáo tăng tốc máy tính. Hãy ưu tiên các công cụ có sẵn trong Windows.
+</p>
+
+<div class="safety">
+<b>Lưu ý an toàn:</b>
+Nếu máy tính quá nóng bất thường, phát ra tiếng động lạ, có dấu hiệu hư hỏng hoặc chứa dữ liệu quan trọng, hãy dừng các thao tác không chắc chắn và nhờ kỹ thuật viên đáng tin cậy hỗ trợ.
+</div>
+
+<p class="source-note">
+Nội dung mang tính hướng dẫn tham khảo. Tên menu có thể khác nhau tùy phiên bản Windows và cấu hình thiết bị.
+</p>
+
+<hr>
+
+<h2>5. Bài viết liên quan</h2>
+
+<ul>
+<li><a href="wifi-khong-internet.html">Cách khắc phục Wi-Fi kết nối nhưng không có Internet</a></li>
+<li><a href="ung-dung-khong-mo.html">Khắc phục ứng dụng không thể mở trên Windows</a></li>
+<li><a href="o-dia-day.html">Cách giải phóng dung lượng ổ đĩa</a></li>
+</ul>
+
+</div>
+</main>
+
+<footer>
+<a class="brand small" href="../index.html">
+<span class="brand-mark">CT</span>
+<span>Computer <b>Troubleshooting Tips</b></span>
+</a>
+<span>© 2026 · Nội dung hướng dẫn tham khảo</span>
+</footer>
+
+</body>
+</html>
